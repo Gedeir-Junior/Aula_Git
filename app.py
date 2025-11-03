@@ -9,4 +9,4 @@ if "tela" not in st.session_state:
 if st.session_state["tela"] == "inicial":
     tela_inicial()
 else:
-    tela
+    tela_analise()
